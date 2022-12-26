@@ -1,7 +1,3 @@
-Welcome to the FireQL wiki!
-
-# Example SQL queries
-
 1. Simple select
 
 ```sql
