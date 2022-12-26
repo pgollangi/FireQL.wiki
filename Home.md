@@ -1,23 +1,59 @@
 Please note that fields names are case sensitive.
 
-# Select
-1. Simple select
+# Sample Queries
 
+## Select
 ```sql
+-- Simple select
 select Id from users
 ```
 
-2. Select field alias
 ```sql
+-- Select field alias
 select EmailId as email from users
 ```
 
-3. Select nested map
 ```sql
-select Id, Email, `Address.City` as city from users
+-- Select all fields
+select * from users
 ```
-Notice Backtick (`) when using field path
 
-# Where
+```sql
+-- Select nested map
+select Id, Email, `Address.City` as city from users
+-- Notice Backtick (`) when using field path
+```
 
-# Limit
+
+## Where
+```sql
+select * from users where Id > 20
+```
+```sql
+select * from users where Id > 20 AND Id > 100 
+```
+```sql
+select * from users where `Address.Country` = 'India'
+```
+
+## Order By
+```sql
+select * from users where Id > 50 order by Id DESC
+```
+
+```sql
+select * from users where Id > 20 order by `Address.Country` ASC
+```
+
+## Limit
+
+```sql
+select * from users limit 15
+```
+
+```sql
+select * from users where Id > 20  limit 15
+```
+```sql
+select * from users where Id > 20 order by `Address.Country` DESC limit 15
+```
