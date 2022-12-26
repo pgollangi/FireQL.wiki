@@ -1,5 +1,3 @@
-Please note that fields names are case sensitive.
-
 # Sample Queries
 
 ## Select
