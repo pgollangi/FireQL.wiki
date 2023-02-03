@@ -22,6 +22,10 @@ select Id, Email, `Address.City` as city from users
 -- Notice Backtick (`) when using field path
 ```
 
+```sql
+-- Select expressions
+select id, (age > 100) as centenarian from users
+```
 
 ## Where
 ```sql
